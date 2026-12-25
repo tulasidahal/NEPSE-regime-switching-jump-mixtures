@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "NEPSE regime-switching jump mixtures: Monte Carlo and quadrature"
+message: "If you use this software, please cite the associated manuscript and the software release."
+type: software
+authors:
+  - family-names: Dahal
+    given-names: Tulasi
+    orcid: "https://orcid.org/0009-0006-4883-3951"
+  - family-names: Basyal
+    given-names: Kishor
+    orcid: "https://orcid.org/0009-0006-3232-6648"
